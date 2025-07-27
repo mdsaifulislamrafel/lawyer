@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Inter', system-ui, sans-serif;
+    scroll-behavior: smooth;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', Georgia, serif;
+    line-height: 1.2;
+  }
+  
+  body {
+    @apply bg-white text-secondary-800;
+    margin: 0;
+    min-height: 100vh;
+  }
+}
+
+@layer components {
+  .container-custom {
+    @apply container mx-auto px-4 sm:px-6 lg:px-8;
+  }
+  
+  .btn-primary {
+    @apply bg-primary-800 hover:bg-primary-900 text-white font-medium py-2 px-4 rounded transition-all duration-300;
+  }
+  
+  .btn-secondary {
+    @apply bg-white hover:bg-gray-100 text-primary-800 border border-primary-800 font-medium py-2 px-4 rounded transition-all duration-300;
+  }
+  
+  .section-title {
+    @apply text-3xl md:text-4xl font-bold text-primary-800 mb-4;
+  }
+  
+  .subsection-title {
+    @apply text-2xl md:text-3xl font-semibold text-primary-800 mb-3;
+  }
+  
+  .nav-link {
+    @apply relative px-3 py-2 rounded-md text-sm font-medium transition-all duration-300;
+  }
+  
+  .nav-link:after {
+    @apply absolute bottom-0 left-0 w-0 h-0.5 bg-accent-600 transition-all duration-300 content-[''];
+  }
+  
+  .nav-link:hover:after {
+    @apply w-full;
+  }
+  
+  .nav-link.active:after {
+    @apply w-full;
+  }
+}
