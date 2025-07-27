@@ -10,7 +10,7 @@ const port = process.env.PORT || 5002
 app.use(cors(
 
   {
-    origin: ["http://localhost:5173", ""],
+    origin: ["http://localhost:5173", "https://lawyer.lenscafestudio.com"],
     methods: ["GET", "POST", "PUT", "PATCH", "DELETE"],
     withCredentials: true,
   }
